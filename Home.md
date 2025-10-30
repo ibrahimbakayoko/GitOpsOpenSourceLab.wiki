@@ -1,83 +1,103 @@
+# 🧭 GitOps Template Lab — Documentation Officielle
+
+Bienvenue dans la documentation complète du **GitOps Template Lab**.  
+Ce projet a pour objectif de te guider pas à pas dans la mise en place d’une **infrastructure GitOps complète** avec **Argo CD**, **Kubernetes (K3d/K3s)** et un ensemble de bonnes pratiques **DevSecOps**.
 
 ---
 
-# 2️⃣ Exemple de structure Wiki complète
+## 📘 Table des matières
 
-### Page principale : **GitOps Template Lab**
-- Présentation du projet  
-- Objectifs et stack technique  
-- Lien vers Quick Start (README)  
-
----
-
-### Pages secondaires :
-
-#### 1️⃣ Introduction & Contexte
+### 🔹 [1. Introduction & Contexte](Introduction-&-Contexte)
 - Qu’est-ce que GitOps ?  
-- Avantages pour DevOps et Kubernetes  
-- Pattern App of Apps  
-
-#### 2️⃣ Architecture
-- Schéma du lab  
-- Relation `apps/` → `environments/` → `argocd/`  
-- Explication AppProjects et App of Apps  
-
-#### 3️⃣ Prérequis
-- Versions recommandées : Docker, kubectl, k3d, ArgoCD CLI, Helm  
-- Dépôt Git privé  
-- Tokens et secrets nécessaires  
-
-#### 4️⃣ Structure du dépôt détaillée
-- `apps/` → exemples manifest Nginx, backend  
-- `environments/` → dev / prod apps  
-- `argocd/` → AppProjects YAML, App of Apps YAML  
-- `security/` → Trivy, Kyverno, SealedSecrets  
-- `observability/` → Prometheus, Grafana, Loki  
-
-#### 5️⃣ Déploiement étape par étape
-- Cluster K3d ou cloud  
-- ArgoCD installation  
-- AppProjects + App of Apps  
-- Synchronisation et validation  
-- Commandes CLI et screenshots  
-
-#### 6️⃣ Sécurité GitOps
-- SealedSecrets / SOPS  
-- RBAC ArgoCD & Kubernetes  
-- Trivy scan, Cosign signature  
-- Kyverno / OPA policies  
-
-#### 7️⃣ Observabilité
-- Dashboards Grafana et métriques Prometheus  
-- Logs centralisés avec Loki  
-- Alertmanager configuration  
-
-#### 8️⃣ CI/CD
-- GitHub Actions / GitLab CI  
-- Pipeline complet : build → scan → sign → sync ArgoCD  
-
-#### 9️⃣ Personnalisation & Extension
-- Ajouter apps  
-- Ajouter environnements  
-- Ajouter policies sécurité  
-
-#### 10️⃣ FAQ / Dépannage
-- Erreurs fréquentes ArgoCD / OutOfSync  
-- Solutions rapides  
-
-#### 11️⃣ Références & Liens utiles
-- ArgoCD docs  
-- Kubernetes docs  
-- SealedSecrets, Kyverno, Trivy, Cosign  
+- Principes fondamentaux (déclaratif, automatisé, traçable)  
+- Intérêt pour les environnements Kubernetes  
+- Présentation du lab et des objectifs pédagogiques  
 
 ---
 
-💡 **Résumé de l’approche :**
-- README = **vue d’ensemble + Quick Start + badges**  
-- Wiki = **guide complet, pédagogique, tutoriel pas-à-pas**  
+### 🔹 [2. Architecture GitOps](Architecture-GitOps)
+- Schéma global de l’architecture  
+- Structure du dépôt Git (`apps/`, `environments/`, `argocd/`)  
+- Pattern *App of Apps*  
+- Rôle des AppProjects et Applications Argo CD  
 
 ---
 
-Si tu veux, je peux te faire une **version “ready-to-clone” complète avec Nginx sécurisé, AppProjects, App of Apps, Trivy, SealedSecrets et pipeline CI**, prête à partager sur GitHub et LinkedIn.  
+### 🔹 [3. Prérequis](Prérequis)
+- Environnement système (Mac, Linux, Windows WSL)  
+- Outils nécessaires : Docker, kubectl, k3d/k3s, ArgoCD CLI, Helm  
+- Configuration du dépôt Git privé  
+- Accès et authentification (SSH Keys, PAT GitHub, tokens ArgoCD)  
 
-Veux‑tu que je fasse ça ?
+---
+
+### 🔹 [4. Structure du dépôt détaillée](Structure-du-dépôt-détaillée)
+- Description des répertoires  
+- Exemple de manifest `nginx` dans `apps/`  
+- Organisation des environnements `dev/` et `prod/`  
+- Fichiers `AppProject` et `App of Apps` dans `argocd/`  
+- Extensions possibles : `security/`, `observability/`  
+
+---
+
+### 🔹 [5. Déploiement étape par étape](Déploiement-étape-par-étape)
+- Création du cluster Kubernetes (K3d ou K3s)  
+- Installation et configuration d’Argo CD  
+- Déploiement des AppProjects  
+- Création et synchronisation de l’App of Apps  
+- Vérification via l’interface web et ArgoCD CLI  
+
+---
+
+### 🔹 [6. Sécurité GitOps](Sécurité-GitOps)
+- Gestion des secrets avec SealedSecrets / SOPS  
+- Signature d’images avec Cosign  
+- Scan de vulnérabilités (Trivy, Grype)  
+- Politiques de conformité avec Kyverno / OPA  
+- RBAC et gestion des accès sur ArgoCD  
+
+---
+
+### 🔹 [7. Observabilité & Monitoring](Observabilité)
+- Déploiement de Prometheus & Grafana  
+- Monitoring des applications ArgoCD  
+- Tableaux de bord GitOps  
+- Intégration avec Loki et Alertmanager  
+
+---
+
+### 🔹 [8. CI/CD GitOps](CI-CD)
+- Intégration GitHub Actions ou GitLab CI  
+- Pipeline complet : build → scan → sign → deploy  
+- Synchronisation automatique via ArgoCD webhook  
+- Gestion des rollbacks et self-healing  
+
+---
+
+### 🔹 [9. Personnalisation & Extension](Personnalisation-&-Extension)
+- Ajouter de nouvelles applications  
+- Créer un nouvel environnement (staging, preprod…)  
+- Étendre la sécurité et les politiques  
+- Intégrer d’autres outils DevSecOps  
+
+---
+
+### 🔹 [10. FAQ & Dépannage](FAQ--Dépannage)
+- Erreurs fréquentes Argo CD (OutOfSync, forbidden, missing project)  
+- Problèmes de synchronisation Git  
+- Diagnostic via CLI et logs  
+- Bonnes pratiques de maintenance  
+
+---
+
+### 🔹 [11. Références & Liens utiles](Références)
+- Documentation officielle Argo CD  
+- Documentation Kubernetes  
+- Liens vers SealedSecrets, Kyverno, Trivy, Cosign  
+- Recommandations pour aller plus loin  
+
+---
+
+💡 **Résumé :**
+- 🧩 Le `README.md` du dépôt → pour une vue d’ensemble rapide  
+- 📖 Le **Wiki GitHub** → pour la documentation complète, pédagogique et reproductible  
