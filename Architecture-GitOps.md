@@ -187,7 +187,8 @@ spec:
 
 🧭 Et après ?
 
-Passe à la suite 👉 3. Prérequis & Installation
+Passe à la suite 👉 
+3. Prérequis & Installation
 
 Tu y trouveras la configuration requise pour ton environnement local et les étapes d’installation d’Argo CD.
 
