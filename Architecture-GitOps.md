@@ -40,6 +40,7 @@ Voici la logique générale du flux GitOps :
 
 La structure du projet GitOps suit une hiérarchie claire et modulaire :
 
+```bash
 gitops-lab/
 │
 ├── apps/
@@ -63,7 +64,7 @@ gitops-lab/
 ├── dev-project.yaml
 ├── prod-project.yaml
 └── app-of-apps.yaml
-
+```
 
 ### 📁 Description des dossiers
 
