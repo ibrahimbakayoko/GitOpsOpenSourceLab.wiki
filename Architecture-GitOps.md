@@ -10,6 +10,7 @@ Cette section détaille la structure complète du **GitOps Template Lab**, son s
 
 Voici la logique générale du flux GitOps :  
 
+```bash
    ┌───────────────────────────────┐
    │         Dépôt Git             │
    │ (Source of Truth - manifests) │
@@ -26,6 +27,7 @@ Voici la logique générale du flux GitOps :
       │   Cluster Kubernetes       │
       │ (Applications déployées)  │
       └───────────────────────────┘
+```
 
 ### 🔁 Fonctionnement général
 
@@ -113,6 +115,8 @@ spec:
       prune: true
       selfHeal: true
 
+```
+
 ##🧱 Rôle des AppProjects et Applications Argo CD
 🧭 AppProject
 
@@ -125,6 +129,8 @@ Quels namespaces et clusters sont accessibles
 Quelles ressources peuvent être créées
 
 👉 Exemple : dev-project.yaml
+
+```bash
 
 apiVersion: argoproj.io/v1alpha1
 kind: AppProject
@@ -141,7 +147,7 @@ spec:
   clusterResourceWhitelist:
     - group: '*'
       kind: '*'
-
+```
 
 ## 🚀 Application
 
@@ -155,6 +161,8 @@ Où les appliquer (cluster + namespace)
 Comment gérer la synchronisation
 
 👉 Exemple : nginx-app.yaml
+
+```bash
 
 apiVersion: argoproj.io/v1alpha1
 kind: Application
@@ -174,6 +182,8 @@ spec:
     automated:
       prune: true
       selfHeal: true
+
+```
 
 🧭 Et après ?
 
