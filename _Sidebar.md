@@ -4,4 +4,4 @@
 - [Introduction & Contexte](Introduction‐&‐Contexte)
 - [Prérequis & Installation](Prérequis-&-Installation)
 - [Architecture GitOps](Architecture-GitOps)
-- [Structure du dépôt détaillée](Structure-du-depot-detaillee)
+- [Structure du dépôt détaillée](Structure-du-dépôt-détaillée)
