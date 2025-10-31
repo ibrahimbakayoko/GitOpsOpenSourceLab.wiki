@@ -82,7 +82,7 @@ spec:
 💡 Chaque application peut être réutilisée dans plusieurs environnements (dev, prod) via Argo CD.
 ```
 
-🌍 2️⃣ Dossier environments/ — Déploiement par environnement
+## 🌍 2️⃣ Dossier environments/ — Déploiement par environnement
 Contient les Applications Argo CD qui déploient les manifests des apps dans les namespaces correspondants.
 
 Dev
@@ -119,7 +119,7 @@ spec:
       selfHeal: true
 ```
 
-🧱 3️⃣ Dossier argocd/ — AppProjects et App of Apps
+## 🧱 3️⃣ Dossier argocd/ — AppProjects et App of Apps
 Ce répertoire contient les projets Argo CD et l’application racine qui déploie toutes les applications enfants.
 
 📄 argocd/dev-project.yaml
@@ -165,7 +165,7 @@ spec:
 
 💡 Le pattern App of Apps permet de centraliser la gestion et le déploiement automatique de toutes les applications d’un environnement.
 
-🛡️ 4️⃣ Extensions à venir
+## 🛡️ 4️⃣ Extensions à venir
 Pour enrichir le projet, tu peux ajouter des dossiers spécifiques :
 
 security/
