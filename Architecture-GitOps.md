@@ -6,7 +6,7 @@ Cette section détaille la structure complète du **GitOps Template Lab**, son s
 
 ## 🗺️ Schéma global de l’architecture
 
-> *(À compléter avec le diagramme visuel — diagrams.net ou [Excalidraw](https://excalidraw.com/))*
+<!-- *(À compléter avec le diagramme visuel — diagrams.net ou [Excalidraw](https://excalidraw.com/))* -->
 
 Voici la logique générale du flux GitOps :  
 
